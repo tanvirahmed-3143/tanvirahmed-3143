@@ -34,7 +34,7 @@ graduate research abroad.
 
 ## 🏆 Highlights
 
-- 🏅 **SSC GPA 4.78 / 5.00** — high marks in Mathematics, Science, and ICT
+- 
 - 🥇 **ICT Olympiad participant** — competitive informatics against regional peers
 - 🌐 Built my [portfolio website](https://tanvirahmed3143.netlify.app/) from scratch —
   no frameworks, plain HTML/CSS/JS, light & dark themes
