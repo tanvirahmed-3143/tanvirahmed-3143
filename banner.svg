@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Tanvir Ahmed — HSC student learning software engineering in public">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c0f0f"/>
+      <stop offset="1" stop-color="#121010"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.88" cy="0.2" r="0.75">
+      <stop offset="0" stop-color="#a4161a" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#a4161a" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#a4161a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a4161a"/>
+      <stop offset="1" stop-color="#e5484d"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1200" height="320" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#glow)"/>
+    <g stroke="#f1eae7" stroke-opacity="0.05">
+      <path d="M60 0V320M120 0V320M180 0V320M240 0V320M300 0V320M360 0V320M420 0V320M480 0V320M540 0V320M600 0V320M660 0V320M720 0V320M780 0V320M840 0V320M900 0V320M960 0V320M1020 0V320M1080 0V320M1140 0V320"/>
+      <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200"/>
+    </g>
+    <text x="1046" y="248" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="190" fill="#a4161a" fill-opacity="0.16">TA</text>
+    <circle cx="1092" cy="86" r="5" fill="#e5484d" fill-opacity="0.85"/>
+    <circle cx="950" cy="52" r="3" fill="#e5484d" fill-opacity="0.5"/>
+    <circle cx="1150" cy="150" r="3.5" fill="#e5484d" fill-opacity="0.45"/>
+
+    <!-- logo block -->
+    <rect x="96" y="92" width="76" height="76" rx="20" fill="#a4161a"/>
+    <rect x="96" y="92" width="76" height="76" rx="20" fill="none" stroke="#e5484d" stroke-opacity="0.35"/>
+    <text x="134" y="140" text-anchor="middle" font-family="'Cascadia Mono', Consolas, monospace" font-size="30" font-weight="700" fill="#ffffff">&gt;_</text>
+
+    <!-- name + tagline -->
+    <text x="196" y="134" font-family="'Segoe UI', system-ui, sans-serif" font-size="56" font-weight="700" letter-spacing="-1" fill="#f1eae7">Tanvir Ahmed</text>
+    <text x="198" y="172" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" fill="#a89c98">HSC student · learning software engineering in public</text>
+
+    <!-- focus chips -->
+    <g font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="600">
+      <rect x="198" y="206" width="78" height="34" rx="17" fill="#1e1717" stroke="#443636"/>
+      <text x="237" y="228" text-anchor="middle" fill="#d9cfc9">Python</text>
+      <rect x="288" y="206" width="128" height="34" rx="17" fill="#1e1717" stroke="#443636"/>
+      <text x="352" y="228" text-anchor="middle" fill="#d9cfc9">Cybersecurity</text>
+      <rect x="428" y="206" width="70" height="34" rx="17" fill="#1e1717" stroke="#443636"/>
+      <text x="463" y="228" text-anchor="middle" fill="#d9cfc9">Linux</text>
+      <rect x="510" y="206" width="84" height="34" rx="17" fill="#1e1717" stroke="#443636"/>
+      <text x="552" y="228" text-anchor="middle" fill="#d9cfc9">Trading</text>
+      <rect x="606" y="206" width="86" height="34" rx="17" fill="#1e1717" stroke="#443636"/>
+      <text x="649" y="228" text-anchor="middle" fill="#d9cfc9">Automation</text>
+    </g>
+
+    <!-- footer line -->
+    <rect x="198" y="268" width="270" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="1146" y="296" text-anchor="end" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#8b7f7b">github.com/tanvirahmed-3143</text>
+  </g>
+  <rect width="1199" height="319" x="0.5" y="0.5" rx="24" fill="none" stroke="#3a2d2d"/>
+</svg>

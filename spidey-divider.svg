@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="36" viewBox="0 0 1200 36" role="img" aria-label="web divider with a crawling spider">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d8353f" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#a31f28" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#d8353f"/>
+      <stop offset="0.75" stop-color="#a31f28" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#d8353f" stop-opacity="0"/>
+    </linearGradient>
+    <g id="spider" fill="none" stroke="#d8353f" stroke-width="3" stroke-linecap="round">
+      <g id="legsR">
+        <path d="M-5,-33 C-16,-41 -25,-41 -33,-52"/>
+        <path d="M-7,-26 C-19,-25 -28,-19 -38,-23"/>
+        <path d="M-7,-18 C-18,-11 -27,-3 -35,-6"/>
+        <path d="M-5,-11 C-13,-2 -18,8 -24,19"/>
+      </g>
+      <use xlink:href="#legsR" href="#legsR" transform="scale(-1,1)"/>
+      <g fill="#d8353f" stroke="none">
+        <circle cx="0" cy="-37" r="5"/>
+        <ellipse cx="0" cy="-28" rx="6" ry="8"/>
+        <path d="M0,-21 C8,-13 10,-1 0,15 C-10,-1 -8,-13 0,-21"/>
+      </g>
+    </g>
+  </defs>
+
+  <rect x="60" y="17" width="1080" height="2" rx="1" fill="url(#fade)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- spider crawling back and forth along the line -->
+  <g transform="translate(600,18)">
+    <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;340 0;0 0;-340 0;0 0" keyTimes="0;0.25;0.5;0.75;1" dur="18s" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.6;0 0" dur="0.7s" repeatCount="indefinite"/>
+      <use xlink:href="#spider" href="#spider" transform="scale(0.3)" opacity="0.9"/>
+    </g>
+  </g>
+</svg>
